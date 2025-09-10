@@ -2,6 +2,8 @@
 
 This is the RhythmWave app. It is written on top of react native, typescript, and expo. It is designed to run on both Android and iOS, including native modules for each platform to handle gapless audio playback and track management.
 
+[Here’s the Step-By-Step Guide to Create a Spotify-Like Music Streaming App in React Native.](https://www.sevensquaretech.com/spotify-like-music-app-react-native-guide-github-code/)
+
 ### Contributing
 
 RhythmWave Mobile is licensed under AGPLv3 - and we welcome contributions. If you are interested in contributing, the best way to get started is to [join our Discord](https://relisten.net/discord) and say hello in the #new-contributors channel. Here you can get help setting up the repository and figuring out what might be worthwhile to work on. In general, we graciously welcome contributions, but we also maintain some level of control over the feature-set and code quality, so it's always worth checking in with us before writing code.
