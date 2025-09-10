@@ -1,0 +1,115 @@
+{
+  "expo": {
+    "experiments": {
+      "tsconfigPaths": true,
+      "typedRoutes": false
+    },
+    "name": "RhythmWave",
+    "slug": "RhythmWave",
+    "version": "6.0.2",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "scheme": "RhythmWave",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#004251"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "appStoreUrl": "https://apps.apple.com/us/app/RhythmWave-all-live-music/id715886886",
+      "associatedDomains": [
+        "applinks:RhythmWave.net"
+      ],
+      "supportsTablet": true,
+      "bundleIdentifier": "com.Dev.ios.Listen-to-the-Dead",
+      "infoPlist": {
+        "UIBackgroundModes": [
+          "audio"
+        ]
+      },
+      "buildNumber": "6020"
+    },
+    "android": {
+      "edgeToEdgeEnabled": true,
+      "playStoreUrl": "https://play.google.com/store/apps/details?id=net.RhythmWave.android",
+      "intentFilters": [
+        {
+          "action": "VIEW",
+          "autoVerify": true,
+          "data": [
+            {
+              "scheme": "https",
+              "host": "*.RhythmWave.net",
+              "pathPrefix": "/"
+            },
+            {
+              "scheme": "https",
+              "host": "RhythmWave.net",
+              "pathPrefix": "/"
+            }
+          ],
+          "category": [
+            "BROWSABLE",
+            "DEFAULT"
+          ]
+        }
+      ],
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/ic_foreground.png",
+        "backgroundImage": "./assets/ic_background.png",
+        "backgroundColor": "#ffffff"
+      },
+      "icon": "./assets/ic_playstore.png",
+      "package": "net.RhythmWave.android",
+      "versionCode": 6020
+    },
+    "jsEngine": "hermes",
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "platforms": [
+      "ios",
+      "android"
+    ],
+    "plugins": [
+      "expo-router",
+      [
+        "expo-build-properties",
+        {
+          "android": {
+            "compileSdkVersion": 35,
+            "minSdkVersion": 30,
+            "targetSdkVersion": 35
+          },
+          "ios": {
+            "useFrameworks": "static"
+          }
+        }
+      ],
+      "expo-asset",
+      [
+        "@sentry/react-native/expo",
+        {
+          "organization": "RhythmWave-zp",
+          "project": "RhythmWave-mobile",
+          "url": "https://sentry.io/"
+        }
+      ],
+      "expo-web-browser"
+    ],
+    "extra": {
+      "router": {
+        "origin": false
+      },
+      "eas": {
+        "projectId": "3b18b7db-fdf8-4a2c-8c24-19e24a8fd3a8"
+      }
+    },
+    "owner": "RhythmWave",
+    "newArchEnabled": true
+  }
+}
